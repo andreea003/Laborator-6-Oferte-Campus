@@ -1,0 +1,19 @@
+You are helping build "Oferte în campus", an Expo (React Native) app in JavaScript.
+- Develop in Expo Go and build the standalone Android preview with EAS.
+- Install packages ONLY with "npx expo install <package>", never npm install.
+- Plain JavaScript, functional components and hooks. No TypeScript, no extra UI libraries.
+- All user-facing text in Romanian with diacritics.
+- Keep business logic (distance, zone checks, time rules) as pure functions in src/logica.js.
+- Notifications are LOCAL only (expo-notifications). No remote push, no backend, no API keys.
+- Location starts ONLY after the user presses a button (privacy by default).
+- After each change, tell me exactly how to test it in Expo Go.
+- Change only what the current request asks for.
+- Expo is already running in my own terminal with Fast Refresh. Never run "expo start" yourself; just save the files and I will check the result on my phone.
+- Do not use StyleSheet.absoluteFillObject (removed in this React Native version); write position: 'absolute', top: 0, left: 0, right: 0, bottom: 0 instead.
+- Do not set a map provider; use the default (Apple Maps on iOS, Google Maps on Android).
+- Use Expo Go for development and EAS preview for the standalone Android APK.
+- Never put secrets in client code. EXPO_PUBLIC_ variables enter the bundle.
+- Store offers, codes and acknowledgement only in expo-secure-store.
+- Never put promo codes or coordinates in notifications or logs.
+- Put Jest tests in __tests__/ and run npm test with jest-expo.
+- Keep position and schedule simulation restricted to __DEV__.

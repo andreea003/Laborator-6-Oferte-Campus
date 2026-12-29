@@ -1,0 +1,67 @@
+// Parteneri fictivi din jurul Universității de Vest din Timișoara.
+// Centrul campusului este în afara tuturor zonelor (util la testare).
+export const CENTRU_CAMPUS = { latitude: 45.7472, longitude: 21.231 };
+
+export const parteneri = [
+  {
+    id: 'cafeneaua-boema',
+    nume: 'Cafeneaua Boema',
+    categorie: 'cafea',
+    latitude: 45.7487,
+    longitude: 21.231,
+    raza: 150,
+    oferta: '20% reducere la orice cappuccino.',
+    cod: 'BOEMA20',
+  },
+  {
+    id: 'copy-rapid',
+    nume: 'Copy Rapid',
+    categorie: 'copiere',
+    latitude: 45.7477,
+    longitude: 21.2331,
+    raza: 150,
+    oferta: '50 de pagini alb-negru la preț de 30.',
+    cod: 'COPY50',
+  },
+  {
+    id: 'libraria-pagina-alba',
+    nume: 'Librăria Pagina Albă',
+    categorie: 'carti',
+    latitude: 45.746,
+    longitude: 21.2323,
+    raza: 150,
+    oferta: '15% reducere la cursuri și manuale.',
+    cod: 'PAGINA15',
+  },
+  {
+    id: 'patiseria-cornul-auriu',
+    nume: 'Patiseria Cornul Auriu',
+    categorie: 'patiserie',
+    program: { start: 7, sfarsit: 11 },
+    latitude: 45.746,
+    longitude: 21.2297,
+    raza: 150,
+    oferta: 'Cumperi doi covrigi și primești unul gratuit.',
+    cod: 'CORN3',
+  },
+  {
+    id: 'espresso-de-seminar',
+    nume: 'Espresso de Seminar',
+    categorie: 'cafea',
+    latitude: 45.7477,
+    longitude: 21.2289,
+    raza: 150,
+    oferta: 'Espresso dublu la preț de espresso simplu.',
+    cod: 'SEMINAR2',
+  },
+  {
+    id: 'bistro-uvt',
+    nume: 'Bistro Studențesc',
+    categorie: 'mancare',
+    latitude: 45.7492,
+    longitude: 21.2340,
+    raza: 150,
+    oferta: '25% reducere la meniul zilei.',
+    cod: 'BISTRO25',
+  },
+];

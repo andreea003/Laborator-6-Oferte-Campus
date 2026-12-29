@@ -1,0 +1,23 @@
+name: Teste
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  teste:
+    strategy:
+      fail-fast: false
+      matrix:
+        proiect: [oferte-cline, oferte-claude]
+    defaults:
+      run:
+        working-directory: Lab6-TAMA/${{ matrix.proiect }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: Lab6-TAMA/${{ matrix.proiect }}/package-lock.json
+      - run: npm ci
+      - run: npm test -- --ci --runInBand

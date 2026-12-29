@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+dist/
+coverage/
+.env
+.env.*
+*.log
+*.jks
+*.keystore
+credentials.json
+android/
+ios/

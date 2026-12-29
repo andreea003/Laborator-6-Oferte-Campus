@@ -1,0 +1,15 @@
+node_modules/
+.expo/
+dist/
+coverage/
+.env*
+*.log
+*.jks
+*.keystore
+credentials.json
+android/
+ios/
+__tests__/
+.github/
+CLAUDE.md
+.clinerules
